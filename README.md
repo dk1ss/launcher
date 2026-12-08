@@ -1,4 +1,4 @@
-# MyLauncher
+# Launcher
 
 A custom home screen for Android TV, built for a Sony Bravia (Android TV 9).
 No ads, no recommendations, just your apps in an Apple TV-style layout.
