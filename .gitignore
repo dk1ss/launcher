@@ -1,0 +1,19 @@
+# Build and IDE
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+*.apk
+captures/
+
+# Debug output from the TV (contains device and Bluetooth addresses)
+log*.txt
+crash.txt
+keys.txt
+start.txt
+disabled.txt
+
+# OS files
+.DS_Store
+Thumbs.db

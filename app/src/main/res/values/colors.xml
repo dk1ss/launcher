@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="text">#F4F5F7</color>
+    <color name="text_dim">#8B93A3</color>
+    <color name="tile_bg">#1E2330</color>
+</resources>

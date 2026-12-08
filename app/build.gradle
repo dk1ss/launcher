@@ -1,0 +1,35 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'de.david.launcher'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'de.david.launcher'
+        minSdk 26
+        targetSdk 34
+        versionCode 14
+        versionName "6.2"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            // So that "Build APK" produces an installable file right away
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+// No external libraries needed.

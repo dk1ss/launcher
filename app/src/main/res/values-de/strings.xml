@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- German translation: used automatically when the TV is set to German. -->
+<resources>
+    <string name="apps_button_label">MyLauncher – Apps-Knopf</string>
+    <string name="apps_button_desc">Öffnet den Startbildschirm, wenn du auf der Fernbedienung den Apps-Knopf drückst. Liest keine Bildschirminhalte.</string>
+
+    <string name="settings">Einstellungen</string>
+    <string name="system_settings">Systemeinstellungen</string>
+    <string name="hidden">Ausgeblendet</string>
+    <string name="hidden_hint">Auswählen, um wieder anzuzeigen</string>
+    <string name="hidden_apps_count">Ausgeblendete Apps (%1$d)</string>
+    <string name="move_left">Nach links</string>
+    <string name="move_right">Nach rechts</string>
+    <string name="move_to_front">Ganz nach vorne</string>
+    <string name="hide">Ausblenden</string>
+    <string name="app_info">App-Info</string>
+    <string name="cannot_open">%1$s lässt sich nicht öffnen</string>
+</resources>

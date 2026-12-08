@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyLauncher</string>
+    <string name="apps_button_label">MyLauncher – Apps button</string>
+    <string name="apps_button_desc">Opens the home screen when you press the Apps button on the remote. Does not read any screen content.</string>
+
+    <string name="settings">Settings</string>
+    <string name="system_settings">System settings</string>
+    <string name="hidden">Hidden</string>
+    <string name="hidden_hint">Select to show again</string>
+    <string name="hidden_apps_count">Hidden apps (%1$d)</string>
+    <string name="move_left">Move left</string>
+    <string name="move_right">Move right</string>
+    <string name="move_to_front">Move to front</string>
+    <string name="hide">Hide</string>
+    <string name="app_info">App info</string>
+    <string name="cannot_open">%1$s can\'t be opened</string>
+</resources>
