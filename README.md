@@ -1,9 +1,15 @@
-# MyLauncher
+# Launcher
 
 A custom home screen for Android TV, built for a Sony Bravia (Android TV 9).
 No ads, no recommendations, just your apps in an Apple TV-style layout.
 
-<!-- Add a screenshot or GIF here, e.g.: ![Home screen](docs/screenshot.jpg) -->
+![Home screen](docs/screenshots/home.jpg)
+
+| Background follows the selected app | Side panel (long-press OK) |
+|---|---|
+| ![Home screen with Prime Video selected](docs/screenshots/home-2.jpg) | ![Side panel](docs/screenshots/panel.jpg) |
+
+*Screenshots taken on the TV with `adb shell screencap`. The panel is in German because the TV is set to German.*
 
 ## Features
 
